@@ -14,5 +14,10 @@ pipeline{
                 sh 'cp style.css /var/www/html'
             }
         }
+        post{
+            always {
+                cleanWs()
+            }
+        }
     }
 }
