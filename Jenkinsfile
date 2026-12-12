@@ -9,9 +9,9 @@ pipeline{
         }
         stage('Update index.html'){
             steps{
-                sh 'cp index.html /var/www/html/dev.com'
+                sh 'cp index.html /var/www/html'
                 echo 'index file created'
-                sh 'cp style.css /var/www/html/dev.com'
+                sh 'cp style.css /var/www/html'
             }
         }
         
